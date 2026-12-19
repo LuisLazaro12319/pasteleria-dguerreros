@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #fffbf5;
+    color: #241114;
+  }
+
+  h1, h2, .font-royal {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+@keyframes gentleSnow {
+  0% {
+    transform: translateY(-10vh) translateX(0px) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.78;
+  }
+  88% {
+    opacity: 0.78;
+  }
+  100% {
+    transform: translateY(108vh) translateX(28px) rotate(180deg);
+    opacity: 0;
+  }
+}
+
+@keyframes floatCard {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-gentle-snow {
+  animation: gentleSnow linear infinite;
+}
+
+.animate-float-card {
+  animation: floatCard 5s ease-in-out infinite;
+}
